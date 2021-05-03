@@ -1,1 +1,1 @@
-Welcome to the baseball wiki!
+[커밋컨벤션](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
