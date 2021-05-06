@@ -43,4 +43,9 @@ npm i firebase
 
 <br>
 
-# 프로젝트 생성을 마쳤으니 2편에서는 웹 앱을 생성해 보겠습니다.
+프로젝트 생성을 마쳤으니 2편에서는 웹 앱을 생성해 보겠습니다.
+
+<br>
+
+# 참고한 학습자료
+https://www.youtube.com/watch?v=MG3ZTfdxODA&list=WL&index=1&t=614s
